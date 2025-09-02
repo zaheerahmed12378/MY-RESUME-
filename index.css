@@ -1,0 +1,32 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+body{
+    background-color: lightgreen;
+}
+@font-face {
+    font-family: "Montserrat-Italic";
+    src: url(/Montserrat/static/Montserrat-Italic.ttf);
+}
+
+@font-face {
+    font-family:"Roboto-Bold" ;
+    src: url(/Roboto/static/Roboto-Bold.ttf);
+}
+h1 , h2 {
+    background-color: rgb(7, 107, 7);
+    color: white;
+}
+.Objectives > h2 ~p{
+    font-family:"Montserrat-Italic" ;
+}
+.Edu > h2 ~ ul{
+    font-family:"Roboto-Bold" ;
+}
+.My_skills > h2 + ul{
+    list-style: circle;
+}
+.lang >h2 +ul{
+    list-style: lower-alpha;
+}
